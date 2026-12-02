@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Republic of Adygea: Official Internet Portal of Legal Information (region01) · `russia/adygea/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-01 05:13 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-02 05:16 UTC**.
 - Acts held here: 1 295; current at the source: 1 295; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
