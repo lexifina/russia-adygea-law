@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:15:26Z",
+ "generated": "2026-12-08T06:15:38Z",
  "latest": {
   "pravo-adygea|russia/adygea/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1295,
     "source_in_scope": 1295
    },
-   "check_id": "ru-pravo-adygea-20261207T052053Z",
+   "check_id": "ru-pravo-adygea-20261208T051908Z",
    "commits": null,
    "corpus": "russia/adygea/acts",
    "error": null,
-   "finished": "2026-12-07T05:21:32Z",
+   "finished": "2026-12-08T05:19:46Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region01: 1295 law-type documents listed (every page read); 1295 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1295 law-type documents in block region01; newest published 2026-11-25",
    "source": "pravo-adygea",
-   "started": "2026-12-07T05:20:53Z",
+   "started": "2026-12-08T05:19:08Z",
    "unexplained": 0,
    "update": {
     "parts": []
