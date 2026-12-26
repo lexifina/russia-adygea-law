@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Adygea only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:04 UTC, Republic of Adygea: Official Internet Portal of Legal Information (region01): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:09 UTC, Republic of Adygea: Official Internet Portal of Legal Information (region01): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:09](checks/2026-12.md#ru-pravo-adygea-20261226t210915z) | pravo-adygea | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:04](checks/2026-12.md#ru-pravo-adygea-20261223t080406z) | pravo-adygea | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:10](checks/2026-12.md#ru-pravo-adygea-20261223t051012z) | pravo-adygea | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:04](checks/2026-12.md#ru-pravo-adygea-20261222t150405z) | pravo-adygea | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:04](checks/2026-12.md#ru-pravo-adygea-20261222t140409z) | pravo-adygea | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:04](checks/2026-12.md#ru-pravo-adygea-20261222t130405z) | pravo-adygea | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:11](checks/2026-11.md#ru-pravo-adygea-20261129t051157z) | pravo-adygea | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:18](checks/2026-11.md#ru-pravo-adygea-20261128t051855z) | pravo-adygea | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:10](checks/2026-11.md#ru-pravo-adygea-20261127t051052z) | pravo-adygea | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:14](checks/2026-11.md#ru-pravo-adygea-20261126t051445z) | pravo-adygea | 12 | 7 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-adygea-law/compare/00c35cf250eb...a34301262418) |
-| [2026-11-25 05:12](checks/2026-11.md#ru-pravo-adygea-20261125t051207z) | pravo-adygea | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 12:25](checks/2026-11.md#ru-pravo-adygea-20261124t122558z) | pravo-adygea | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 
 ## Check it yourself
 
